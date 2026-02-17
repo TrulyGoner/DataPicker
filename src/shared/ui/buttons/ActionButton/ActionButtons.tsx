@@ -1,9 +1,5 @@
 import styles from './ActionButtons.module.css';
-
-interface ActionButtonsProps {
-  onApply: () => void;
-  onCancel: () => void;
-}
+import type { ActionButtonsProps } from '../../../types';
 
 export const ActionButtons = ({ onApply, onCancel }: ActionButtonsProps) => {
   return (
