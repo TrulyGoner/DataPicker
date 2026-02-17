@@ -1,0 +1,99 @@
+.datePickerContainer {
+  position: relative;
+  width: 100%;
+}
+
+.dateTimeContainer {
+  display: flex;
+  gap: 0.75rem;
+  width: 100%;
+}
+
+.dateTimeField {
+  flex: 1;
+  position: relative;
+  min-width: 0;
+}
+
+.inputWrapper {
+  position: relative;
+  width: 100%;
+}
+
+.input {
+  width: 100%;
+  padding: 8px 12px 8px 12px;
+  padding-right: 40px;
+  border: 1px solid var(--datepicker-border);
+  border-radius: 6px;
+  font-size: 14px;
+  font-family: inherit;
+  transition: border-color 0.2s, box-shadow 0.2s;
+  background-color: var(--datepicker-bg);
+  color: var(--datepicker-text);
+  cursor: pointer;
+}
+
+.input::placeholder {
+  color: #9ca3af;
+}
+
+.input:hover:not(:disabled) {
+  border-color: #9ca3af;
+}
+
+.input:focus {
+  outline: none;
+  border-color: var(--datepicker-primary);
+  box-shadow: 0 0 0 3px var(--datepicker-hover);
+}
+
+.input:disabled {
+  background-color: var(--datepicker-disabled-bg);
+  color: var(--datepicker-disabled-text);
+  cursor: not-allowed;
+}
+
+.icon {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 20px;
+  height: 20px;
+  pointer-events: none;
+  flex-shrink: 0;
+  opacity: 0.6;
+}
+
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 998;
+}
+
+.dropdown {
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 1000;
+  margin-top: 8px;
+  background-color: var(--datepicker-bg);
+  border-radius: 8px;
+  box-shadow: 0 10px 25px var(--datepicker-shadow);
+  display: flex;
+  overflow: hidden;
+}
+
+@media (max-width: 600px) {
+  .dropdown {
+    position: fixed;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+}
+

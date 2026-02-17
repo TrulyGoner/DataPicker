@@ -1,0 +1,81 @@
+.timePicker {
+  background-color: var(--datepicker-bg);
+  border: 1px solid var(--datepicker-border);
+  border-radius: 8px;
+  padding: 1.5rem;
+  max-width: 250px;
+  box-shadow: 0 10px 25px var(--datepicker-shadow);
+}
+
+.title {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--datepicker-text);
+  margin: 0 0 1.5rem 0;
+  padding: 0;
+  text-align: center;
+}
+
+.inputGroup {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.timeInput {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.timeInput label {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #9ca3af;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.timeInput input {
+  width: 60px;
+  padding: 0.75rem;
+  border: 1px solid var(--datepicker-border);
+  border-radius: 6px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  text-align: center;
+  color: var(--datepicker-text);
+  background-color: var(--datepicker-bg);
+  font-family: 'Courier New', monospace;
+  transition: all 0.2s;
+}
+
+.timeInput input:hover {
+  border-color: var(--datepicker-primary);
+}
+
+.timeInput input:focus {
+  outline: none;
+  border-color: var(--datepicker-primary);
+  box-shadow: 0 0 0 3px var(--datepicker-hover);
+}
+
+.timeInput input::-webkit-outer-spin-button,
+.timeInput input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.timeInput input[type=number] {
+  appearance: textfield;
+  -moz-appearance: textfield;
+}
+
+.separator {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--datepicker-text);
+  margin: 0 0.25rem;
+}

@@ -1,0 +1,140 @@
+.calendar {
+  background-color: var(--datepicker-bg);
+  border: 1px solid var(--datepicker-border);
+  border-radius: 8px;
+  padding: 1.5rem;
+  max-width: 350px;
+  box-shadow: 0 10px 25px var(--datepicker-shadow);
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1.5rem;
+}
+
+.navButton {
+  background-color: transparent;
+  border: none;
+  cursor: pointer;
+  color: var(--datepicker-text);
+  padding: 0.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 4px;
+  transition: background-color 0.2s;
+}
+
+.navButton:hover {
+  background-color: var(--datepicker-hover);
+}
+
+.navButton:active {
+  transform: scale(0.95);
+}
+
+.title {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--datepicker-text);
+  margin: 0;
+  padding: 0 1rem;
+  min-width: 140px;
+  text-align: center;
+}
+
+.weekDays {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 0.5rem;
+  margin-bottom: 0.75rem;
+}
+
+.weekDay {
+  text-align: center;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #9ca3af;
+  padding: 0.5rem 0;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.daysGrid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.day {
+  aspect-ratio: 1;
+  border: none;
+  border-radius: 6px;
+  background-color: transparent;
+  color: var(--datepicker-text);
+  font-size: 0.9rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s cubic-bezier(0.34, 1.56, 0.64, 1);
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: inherit;
+}
+
+.day:hover:not(:disabled) {
+  background-color: var(--datepicker-hover);
+  transform: scale(1.05);
+}
+
+.day:active:not(:disabled) {
+  transform: scale(0.95);
+}
+
+.day:disabled {
+  color: var(--datepicker-disabled-text);
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+.day.prevMonth {
+  color: #d1d5db;
+  cursor: default;
+}
+
+.day.prevMonth:hover {
+  background-color: transparent;
+  transform: scale(1);
+}
+
+.day.today {
+  background-color: #dbeafe;
+  color: #1e40af;
+  font-weight: 700;
+  border-radius: 50%;
+}
+
+.day.today:hover:not(:disabled) {
+  background-color: #bfdbfe;
+}
+
+.day.selected {
+  background-color: var(--datepicker-selected);
+  color: #ffffff;
+  font-weight: 700;
+  border-radius: 50%;
+}
+
+.day.selected:hover:not(:disabled) {
+  background-color: #2563eb;
+}
+
+.day.selected:active:not(:disabled) {
+  transform: scale(0.85);
+}
+
+

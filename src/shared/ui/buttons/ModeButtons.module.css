@@ -1,0 +1,39 @@
+.modeSelector {
+  display: flex;
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.modeButton {
+  flex: 1;
+  min-width: 120px;
+  padding: 0.75rem 1rem;
+  border: 2px solid var(--datepicker-border);
+  border-radius: 6px;
+  background-color: var(--datepicker-bg);
+  color: #6b7280;
+  font-size: 0.9rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-family: inherit;
+}
+
+.modeButton:hover {
+  border-color: var(--datepicker-primary);
+  color: var(--datepicker-primary);
+  background-color: var(--datepicker-hover);
+}
+
+.modeButton.active {
+  border-color: var(--datepicker-primary);
+  background-color: var(--datepicker-primary);
+  color: #ffffff;
+  box-shadow: 0 4px 12px #3b82f633;
+}
+
+.modeButton.active:hover {
+  border-color: #2563eb;
+  background-color: #2563eb;
+}
