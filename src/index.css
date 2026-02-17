@@ -1,34 +1,20 @@
+@import './shared/styles/variables.css';
+
 :root {
   font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
   line-height: 1.5;
-  font-weight: 400;
+  font-weight: var(--font-weight-normal);
 
   font-synthesis: none;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
-  --datepicker-primary: #3b82f6;
-  --datepicker-primary-dark: #2563eb;
-  --datepicker-bg: #ffffff;
-  --datepicker-text: #1f2937;
-  --datepicker-text-secondary: #374151;
-  --datepicker-hover: #f0f4ff;
-  --datepicker-selected: #3b82f6;
-  --datepicker-border: #d1d5db;
-  --datepicker-disabled-bg: #f9fafb;
-  --datepicker-disabled-text: #d1d5db;
-  --datepicker-shadow: #0000001a;
-  --datepicker-success-bg: #ecfdf5;
-  --datepicker-success-border: #10b981;
-  --datepicker-success-text: #065f46;
-  --datepicker-white: #ffffff;
-  --body-bg: #f3f4f6;
 }
 
 body {
   margin: 0;
   padding: 0;
-  background-color: var(--body-bg);
+  background-color: var(--color-body-bg);
   min-width: 320px;
   min-height: 100vh;
 }
@@ -38,7 +24,7 @@ body {
   align-items: center;
   justify-content: center;
   min-height: 100vh;
-  padding: 1rem;
+  padding: var(--spacing-md);
 }
 
 * {

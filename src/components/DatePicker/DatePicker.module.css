@@ -1,3 +1,5 @@
+@import '../../shared/styles/variables.css';
+
 .datePickerContainer {
   position: relative;
   width: 100%;
@@ -24,13 +26,13 @@
   width: 100%;
   padding: 8px 12px 8px 12px;
   padding-right: 40px;
-  border: 1px solid var(--datepicker-border);
+  border: 1px solid var(--color-border);
   border-radius: 6px;
   font-size: 14px;
   font-family: inherit;
   transition: border-color 0.2s, box-shadow 0.2s;
-  background-color: var(--datepicker-bg);
-  color: var(--datepicker-text);
+  background-color: var(--color-bg);
+  color: var(--color-text);
   cursor: pointer;
 }
 
@@ -44,13 +46,13 @@
 
 .input:focus {
   outline: none;
-  border-color: var(--datepicker-primary);
-  box-shadow: 0 0 0 3px var(--datepicker-hover);
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px var(--color-hover);
 }
 
 .input:disabled {
-  background-color: var(--datepicker-disabled-bg);
-  color: var(--datepicker-disabled-text);
+  background-color: var(--color-disabled-bg);
+  color: var(--color-disabled-text);
   cursor: not-allowed;
 }
 
@@ -82,9 +84,9 @@
   transform: translateX(-50%);
   z-index: 1000;
   margin-top: 8px;
-  background-color: var(--datepicker-bg);
-  border-radius: 8px;
-  box-shadow: 0 10px 25px var(--datepicker-shadow);
+  background-color: var(--color-bg);
+  border-radius: var(--border-radius-lg);
+  box-shadow: 0 10px 25px var(--color-shadow);
   display: flex;
   overflow: hidden;
 }
