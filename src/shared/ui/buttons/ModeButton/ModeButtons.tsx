@@ -1,6 +1,6 @@
 import styles from './ModeButtons.module.css';
-import type { DatePickerMode, ModeButtonsProps } from '../../../shared/types';
-import { getModeName } from '../../../shared/utils/dateFormatters';
+import type { DatePickerMode, ModeButtonsProps } from '../../../types';
+import { getModeName } from '../../../utils/dateFormatters';
 
 const modes: DatePickerMode[] = ['date', 'time', 'datetime'];
 

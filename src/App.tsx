@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import DatePicker from './components/DatePicker/DatePicker'
-import { ModeButtons, ActionButtons } from './shared/ui/buttons'
+import { ModeButtons } from './shared/ui/buttons/ModeButton'
+import { ActionButtons } from './shared/ui/buttons/ActionButton'
 import { getModeLabel, getResultText } from './shared/utils/dateFormatters'
 import type { DatePickerMode } from './shared/types'
 import './App.css'
